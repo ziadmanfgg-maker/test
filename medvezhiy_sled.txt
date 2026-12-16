@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-teddy-plugins-functional-customize.trycloudflare.com
-=======
-engineers-towers-subsection-generator.trycloudflare.com
->>>>>>> Stashed changes
+speech-clear-realtor-railroad.trycloudflare.com
