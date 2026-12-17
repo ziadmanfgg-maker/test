@@ -1,1 +1,1 @@
-supervisor-owns-wednesday-cdt.trycloudflare.com
+strategy-authorized-winter-seal.trycloudflare.com
