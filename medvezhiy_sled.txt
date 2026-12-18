@@ -1,1 +1,1 @@
-dimension-vegetarian-pray-weight.trycloudflare.com
+config-thumbnails-hugo-attempted.trycloudflare.com
