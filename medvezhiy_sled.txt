@@ -1,1 +1,1 @@
-vegetation-representative-echo-locked.trycloudflare.com
+vbulletin-connectors-dev-function.trycloudflare.com
