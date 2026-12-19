@@ -1,1 +1,1 @@
-samples-asia-oriented-expanded.trycloudflare.com
+cet-types-order-barrel.trycloudflare.com
