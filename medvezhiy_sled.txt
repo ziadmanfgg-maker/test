@@ -1,1 +1,1 @@
-retention-potentially-armed-rating.trycloudflare.com
+cdt-expired-ping-ban.trycloudflare.com
