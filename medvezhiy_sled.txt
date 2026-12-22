@@ -1,1 +1,1 @@
-encryption-adjustments-instrumentation-curve.trycloudflare.com
+suites-breach-translate-locale.trycloudflare.com
