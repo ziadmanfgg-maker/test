@@ -1,1 +1,1 @@
-trusted-elvis-breeding-builds.trycloudflare.com
+scanning-console-ban-lambda.trycloudflare.com
