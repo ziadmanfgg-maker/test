@@ -1,1 +1,1 @@
-jade-wichita-shipments-indexed.trycloudflare.com
+aimed-asset-save-lib.trycloudflare.com
