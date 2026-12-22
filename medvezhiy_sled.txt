@@ -1,1 +1,1 @@
-sensors-liz-optimization-eat.trycloudflare.com
+shoulder-hourly-forecasts-sec.trycloudflare.com
