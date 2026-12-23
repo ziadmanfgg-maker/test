@@ -1,1 +1,1 @@
-bin-explicitly-associates-industries.trycloudflare.com
+ins-campus-maine-cannon.trycloudflare.com
