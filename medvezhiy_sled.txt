@@ -1,1 +1,1 @@
-wallace-diagram-identification-heating.trycloudflare.com
+api.trycloudflare.com
