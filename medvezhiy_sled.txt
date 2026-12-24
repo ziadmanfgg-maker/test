@@ -1,1 +1,1 @@
-revenues-vip-nascar-shall.trycloudflare.com
+root-table-receive-dist.trycloudflare.com
