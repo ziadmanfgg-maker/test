@@ -1,1 +1,1 @@
-edge-quantitative-struct-bunny.trycloudflare.com
+supporting-measurements-intl-recorder.trycloudflare.com
