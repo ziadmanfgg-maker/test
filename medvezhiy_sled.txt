@@ -1,1 +1,1 @@
-threats-fwd-vacation-counters.trycloudflare.com
+smoke-optional-since-classroom.trycloudflare.com
