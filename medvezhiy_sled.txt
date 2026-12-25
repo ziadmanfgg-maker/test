@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-wings-roger-stewart-bikini.trycloudflare.com
-=======
-treating-observations-filename-fcc.trycloudflare.com
->>>>>>> Stashed changes
+way-latest-cattle-notify.trycloudflare.com
