@@ -1,1 +1,1 @@
-lamp-exploration-domains-appliances.trycloudflare.com
+batman-light-count-decreased.trycloudflare.com
