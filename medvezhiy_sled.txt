@@ -1,1 +1,1 @@
-shield-pursuit-cet-bar.trycloudflare.com
+optimization-opened-requested-networks.trycloudflare.com
