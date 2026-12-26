@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-kinds-eval-combination-better.trycloudflare.com
-=======
-planet-interest-jan-run.trycloudflare.com
->>>>>>> Stashed changes
+nsw-castle-encoding-tobago.trycloudflare.com
