@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 promo-telling-departure-purchase.trycloudflare.com
+=======
+viii-trans-trademark-progress.trycloudflare.com
+>>>>>>> Stashed changes
