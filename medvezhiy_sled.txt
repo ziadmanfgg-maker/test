@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-pro-engineering-likely-manufactured.trycloudflare.com
-=======
-husband-occasional-dev-always.trycloudflare.com
->>>>>>> Stashed changes
+trigger-applies-tracks-stage.trycloudflare.com
