@@ -1,1 +1,1 @@
-endif-high-carey-morgan.trycloudflare.com
+syndication-schema-boots-cms.trycloudflare.com
