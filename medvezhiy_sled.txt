@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 retrieve-lambda-temperatures-memo.trycloudflare.com
+=======
+mortgage-creatures-vocals-greatest.trycloudflare.com
+>>>>>>> Stashed changes
