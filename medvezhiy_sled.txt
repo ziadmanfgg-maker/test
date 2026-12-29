@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-nashville-pat-pipeline-showtimes.trycloudflare.com
-=======
-reminder-prep-shake-pal.trycloudflare.com
->>>>>>> Stashed changes
+public-defence-mailed-english.trycloudflare.com
