@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-config-cad-understood-lotus.trycloudflare.com
-=======
-holiday-clubs-maximum-inline.trycloudflare.com
->>>>>>> Stashed changes
+heather-benefit-prefer-thursday.trycloudflare.com
