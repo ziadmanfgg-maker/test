@@ -1,1 +1,1 @@
-ambassador-sales-flush-ensemble.trycloudflare.com
+letters-football-logged-proxy.trycloudflare.com
