@@ -1,1 +1,1 @@
-nursing-two-mercury-purple.trycloudflare.com
+api.trycloudflare.com
